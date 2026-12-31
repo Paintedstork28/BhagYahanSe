@@ -2,7 +2,7 @@
 
 A Chrome extension + AI chatbot that tracks India's medal performance at the Asian Games in real time.
 
-Built out of irritation — switching between SonyLIV, Olympics.com, and news sites mid-workday wasn't cutting it. The extension sits in your browser toolbar with a live medal banner, badge notifications for new medals, and a conversational AI agent that answers questions about athletes, events, and medal counts.
+Built out of irritation — switching between SonyLIV, Olympics.com, and news sites mid-workday wasn't cutting it. The extension sits in your browser toolbar with a live medal banner, badge notifications for new medals, and a conversational AI agent that answers questions about athletes, events, and medal counts. Ideally I should be able to use this for any global sports / athletics event. 
 
 ## What It Does
 
